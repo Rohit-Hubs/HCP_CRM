@@ -2,7 +2,14 @@
 
 A complete, production-grade split-screen CRM module designed for Healthcare Professionals (HCPs) and pharmaceutical sales representatives. The module leverages an AI-First design system: the structured CRM form on the left side is read-only and **entirely AI-controlled**, populated dynamically by talking to the conversational Copilot on the right side.
 
+## 🚀 Tech Stack
+- **Frontend**: React UI with Redux for state management (Vite).
+- **Backend**: Python with FastAPI.
+- **AI Agent Framework**: LangGraph (powered by Groq models like llama-3.1-8b-instant).
+- **Database**: PostgreSQL (SQLAlchemy ORM).
+
 ---
+
 
 ## 🏗️ Architecture & Data Flow
 
@@ -163,4 +170,4 @@ Use the clickable **Demo Scenario Shortcuts** located directly above the chat in
 - **Prompt**: `"Check this interaction for compliance issues."`
 - **Action**: LangGraph calls `compliance_checker_tool` to audit the text notes. The compliance card at the bottom will display the warning status and detail report.
 
-*Once the interaction is finalized, click the **"Save Interaction to CRM"** button at the bottom of the form to commit the record to the SQLite database. You can review all saved records under the **"Logged Interactions"** tab!*
+*Once the interaction is finalized, click the **"Save Interaction to CRM"** button at the bottom of the form to commit the record to the PostgreSQL database. You can review all saved records under the **"Logged Interactions"** tab!*
