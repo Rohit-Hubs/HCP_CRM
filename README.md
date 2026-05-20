@@ -146,7 +146,7 @@ The backend API documentation will be available at `http://localhost:8000/docs`.
 
 ---
 
-## 🎥 Video Demo Walkthrough Scenarios
+## 🔗 LangGraph AI Agent & Tools & Sample Prompts
 
 Use the clickable **Demo Scenario Shortcuts** located directly above the chat input to automatically load and test these prompts:
 
