@@ -1,0 +1,28 @@
+# Virtual environments
+venv/
+env/
+.env
+
+# Node/Frontend
+frontend/node_modules/
+node_modules/
+dist/
+build/
+.npm/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Databases
+*.db
+*.sqlite3
+
+# IDEs
+.vscode/
+.idea/
+
+# Misc
+.DS_Store
